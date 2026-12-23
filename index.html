@@ -8,8 +8,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Firebase SDK (Compat) สำหรับเชื่อมต่อ Cloud Firestore -->
-  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
   <style>
     :root {
       --bg: #f8f7f4;
@@ -869,7 +870,7 @@
       // หากยังไม่ใส่ค่า ระบบจะทำงานด้วย localStorage (โหมดทดสอบ) ให้อัตโนมัติ
       // ==========================================================
       const FIREBASE_CONFIG = {
-        apiKey: "AIzaSyA1xON3FGGHQ5tab-hJJmBz7gNQkDlUyUo",
+  apiKey: "AIzaSyA1xON3FGGHQ5tab-hJJmBz7gNQkDlUyUo",
   authDomain: "menumalatang.firebaseapp.com",
   projectId: "menumalatang",
   storageBucket: "menumalatang.firebasestorage.app",
